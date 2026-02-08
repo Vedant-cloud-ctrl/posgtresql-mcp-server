@@ -1,0 +1,15 @@
+﻿{
+  "mcpServers": {
+    "postgres": {
+      "command": "node",
+      "args": ["C:\\Users\\Vedant\\postgres-mcp-server\\src\\index.js"],
+      "env": {
+        "DB_HOST": "localhost",
+        "DB_PORT": "5432",
+        "DB_NAME": "postgres",
+        "DB_USER": "postgres",
+        "DB_PASSWORD": "YOUR_PASSWORD_HERE"
+      }
+    }
+  }
+}

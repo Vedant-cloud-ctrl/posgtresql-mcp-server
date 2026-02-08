@@ -1,0 +1,41 @@
+{
+  "name": "postgres-mcp-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "i{
+    "name": "postgres-mcp-server",
+      "version": "1.0.0",
+        "description": "PostgreSQL MCP Server for Claude",
+          "main": "src/index.js",
+            "type": "module"  "scripts": {
+                "start": "node src/index.js",
+                    "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "keywords": [
+        "mcp",
+            "postgresql",
+                "database",
+                    "claude"
+  ],
+    "author": "",
+      "license": "ISC"  "dependencies": {
+            "@modelcontextprotocol/sdk": "^1.26.0",
+                "pg": "^8.18.0",
+                    "dotenv": "^16.4.7"
+      }
+    }
+      }
+  ],
+  "scripts"npm install
+  : {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "pg": "^8.18.0"
+  }
+}
