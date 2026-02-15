@@ -3,9 +3,6 @@
 A high-performance **Model Context Protocol (MCP)** server built through recursive agentic development. This server provides Claude and other MCP clients with secure, direct access to PostgreSQL databases.
 
 
-
----
-
 ### The "Meta" Development Story
 This project was not manually coded in the traditional sense. It was **"given birth"** by utilizing a **Windows MCP Server** as an autonomous developer. 
 
@@ -17,8 +14,6 @@ By acting as the Lead Architect, I provided high-level technical requirements an
 
 This demonstrates a shift from manual implementation to **Agentic Orchestration.**
 
----
-
 ### Key Features
 
 * ** Smart Query Execution:** Run optimized `SELECT` queries directly through the LLM interface.
@@ -26,8 +21,6 @@ This demonstrates a shift from manual implementation to **Agentic Orchestration.
 * ** Schema Exploration:** Instantly list tables and inspect complex structures/constraints.
 * ** Connection Pooling:** Robust management via high-performance pooling for efficiency.
 * ** Seamless Config:** Quick-start setup using environment variables and `.env` support.
-
----
 
 ### Integration with Claude Desktop
 
