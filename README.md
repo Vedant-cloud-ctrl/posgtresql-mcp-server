@@ -33,11 +33,17 @@ cp .env.example .env
 4. Edit \.env\ with your PostgreSQL credentials:
 \\\env
 DB_HOST=localhost
+
 DB_PORT=5432
+
 DB_NAME=your_database
+
 DB_USER=your_username
+
 DB_PASSWORD=your_password
+
 DB_MAX_POOL_SIZE=10
+
 DB_QUERY_TIMEOUT=30000
 \\\
 
